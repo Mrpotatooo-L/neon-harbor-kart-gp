@@ -1,7 +1,7 @@
-![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
-![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Mrpotatooo-L/neon-harbor-kart-gp/rank.svg)
-![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Mrpotatooo-L/neon-harbor-kart-gp/reward.svg)
-Entered in the make.fun bounty: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Mrpotatooo-L/neon-harbor-kart-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Mrpotatooo-L/neon-harbor-kart-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[Make the best kart racer game on make.fun](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 # Neon Harbor Kart GP
 
