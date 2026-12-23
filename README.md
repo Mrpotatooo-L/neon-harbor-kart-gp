@@ -1,3 +1,8 @@
+![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Mrpotatooo-L/neon-harbor-kart-gp/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Mrpotatooo-L/neon-harbor-kart-gp/reward.svg)
+Entered in the make.fun bounty: https://make.fun/bounty/best-kart-racer-game-20261222-1600
+
 # Neon Harbor Kart GP
 
 An original top-down kart racer that runs offline in a desktop browser from static files. Built for the make.fun bounty "Make the best kart racer game".
@@ -16,7 +21,7 @@ Open `game/index.html` in Chrome (or serve this folder with `node serve.ts` and 
 - 8-kart starting grid: you plus 7 AI rivals (MOMO, KAI, PIP, ZED, LULU, ORIN, BEA) with rubber-band racing lines
 - One hand-designed closed circuit around a neon harbor: sweeping corners, a tight technical section, red-white kerbs, boost pads
 - 3 laps with lap counter, live position (P1–P8), standings board, minimap and speedometer
-- Item boxes with five items: BOOST, BANANA (drop), SHIELD, STAR (invincible + fast), SHELL (hits the kart ahead) — better items when you are behind
+- Item boxes with five items: BOOST, BANANA (drop), SHIELD, STAR (invincible + fast), SHELL (hits the kart ahead) — better items for trailing karts
 - Drift-boost mechanic, off-road slowdown, kart-to-kart bumps, spin-outs, particles, screen shake
 - Countdown start, final-lap callout, finish screen with full results and times
 - Procedural sound effects via WebAudio; no external assets, no network requests
